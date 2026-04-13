@@ -17,7 +17,7 @@ BFS (Breadth-First Search): Za proveru pobednika i analizu povezanosti ostrva ko
 Memoizacija (Caching): Da bi se ubrzala pretraga, korišćen je dekorator lru_cache za funkcije koje računaju putanje. Ovo drastično smanjuje vreme izvršavanja jer se izbegava ponovno računanje istih putanja u različitim granama stabla pretrage.
 Efikasne strukture podataka: Korišćenje deque strukture za BFS i setova za brzu proveru posećenih čvorova omogućava stabilne performanse i na većim dimenzijama table.
 
-Korišćene tehnologije
+Korišćene tehnologije:
 
 Jezik: Python 3.x
 
