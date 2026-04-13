@@ -18,5 +18,7 @@ Memoizacija (Caching): Da bi se ubrzala pretraga, korišćen je dekorator lru_ca
 Efikasne strukture podataka: Korišćenje deque strukture za BFS i setova za brzu proveru posećenih čvorova omogućava stabilne performanse i na većim dimenzijama table.
 
 Korišćene tehnologije
+
 Jezik: Python 3.x
+
 Biblioteke: Tkinter (GUI), Collections (Deque), Math, Functools (lru_cache).
